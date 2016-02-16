@@ -1,1 +1,2 @@
-Welcome to Codecademy Teams!
+### Weekly Coursework
+Each week, you’ll be assigned either a portion of the Codecademy Pro curriculum, or an independent project – sometimes even a bit of both! You are responsible to complete the curriculum by the discussion section. For example, the first week’s assignment is to complete the HTML/CSS Track, as well as four of the projects in Unit 7. You should complete these by your first Weekly Discussion on Sunday, February 21st, 8-9 PM.
