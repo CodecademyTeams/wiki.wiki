@@ -1,0 +1,2 @@
+- [Schedule](https://github.com/RyzacInc/Codecademy/wiki#schedule)
+- [Projects](https://github.com/RyzacInc/Codecademy/wiki#projects)
